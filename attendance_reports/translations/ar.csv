@@ -1,0 +1,98 @@
+Attendance Reports,تقارير الحضور
+Employee Attendance Summary,ملخص حضور الموظفين
+Employee Attendance Detail,تفاصيل حضور الموظفين
+{0} Attendance records on this day,{0} سجلات حضور في هذا اليوم
+{0} employees have no Holiday List.,{0} موظف ليس لديهم قائمة عطلات.
+{0} repeated punches ignored,تم تجاهل {0} بصمة مكررة
+Present,حاضر
+Absent,غائب
+Leave,إجازة
+Half Day,نصف يوم
+Holiday,عطلة
+Incomplete,غير مكتمل
+No Shift,بدون وردية
+Attendance,سجل الحضور
+Checkin,البصمات
+Absent Days,أيام الغياب
+Present Days,أيام الحضور
+Leave Days,أيام الإجازة
+Incomplete Days,أيام غير مكتملة
+Working Days,أيام العمل
+After relieving date,بعد تاريخ ترك العمل
+Before joining date,قبل تاريخ الالتحاق
+"Attendance says {0}, punches say {1}",سجل الحضور: {0}، والبصمات: {1}
+Average Hours per Present Day,متوسط الساعات لكل يوم حضور
+Company,الشركة
+Date,التاريخ
+Day Status,حالة اليوم
+Days with Punches Outside Shift,أيام بها بصمات خارج الوردية
+Days Worked on a Holiday,أيام عمل في عطلة
+Default Shift,الوردية الافتراضية
+Department,القسم
+Designation,المسمى الوظيفي
+Summary,الملخص
+Detail,التفاصيل
+Device ID,رقم الجهاز
+Early Exit Minutes,دقائق الخروج المبكر
+Early Exits,مرات الخروج المبكر
+Late Entries,مرات التأخير
+Late Minutes,دقائق التأخير
+Employee,الموظف
+Employee ID,كود الموظف
+Employee Name,اسم الموظف
+Employees,الموظفون
+Employee Status,حالة الموظف
+Active,نشط
+Inactive,غير نشط
+Suspended,موقوف
+Left,ترك العمل
+All,الكل
+Expected Hours,الساعات المتوقعة
+Hours Difference,فرق الساعات
+Total Hours,إجمالي الساعات
+Total,الإجمالي
+First Attendance,أول حضور
+Last Attendance,آخر حضور
+First Punch,أول بصمة
+Last Punch,آخر بصمة
+Last punch has no pair,آخر بصمة ليس لها بصمة مقابلة
+Number of Punches,عدد البصمات
+One punch only,بصمة واحدة فقط
+From Date,من تاريخ
+To Date,إلى تاريخ
+From Date and To Date are required.,يجب تحديد من تاريخ وإلى تاريخ.
+To Date cannot be before From Date.,لا يمكن أن يكون إلى تاريخ قبل من تاريخ.
+Please choose a period of {0} days or less.,برجاء اختيار فترة لا تزيد عن {0} يوم.
+Holiday List {0} has no dates in this period ({1} employees).,قائمة العطلات {0} لا تحتوي على تواريخ في هذه الفترة ({1} موظف).
+Their weekly offs may be counted as Absent.,قد تُحسب أيام راحتهم الأسبوعية كغياب.
+Holidays / Weekly Offs,العطلات والراحات الأسبوعية
+Hours Method,طريقة حساب الساعات
+First to Last Punch,من أول بصمة إلى آخر بصمة
+Sum of IN/OUT Pairs,مجموع أزواج الدخول والخروج
+Ignore Repeated Punches Within (Seconds),تجاهل البصمات المكررة خلال (ثانية)
+Invalid hours method.,طريقة حساب الساعات غير صحيحة.
+Leave: {0},إجازة: {0}
+No,لا
+Yes,نعم
+No shift assigned,لا توجد وردية محددة
+Notes,ملاحظات
+Outside Shift,خارج الوردية
+Punches on more than one shift: {0},بصمات على أكثر من وردية: {0}
+Punches outside the shift,بصمات خارج الوردية
+Shift,الوردية
+Shift Start,بداية الوردية
+Shift End,نهاية الوردية
+Shift not finished,الوردية لم تنتهِ بعد
+Shifts Attended,الورديات التي حضرها
+Source,المصدر
+Weekday,اليوم
+Worked on a holiday,عمل في يوم عطلة
+You do not have access to report {0}.,ليس لديك صلاحية على التقرير {0}.
+Export Excel,تصدير إكسل
+Monday,الاثنين
+Tuesday,الثلاثاء
+Wednesday,الأربعاء
+Thursday,الخميس
+Friday,الجمعة
+Saturday,السبت
+Sunday,الأحد
